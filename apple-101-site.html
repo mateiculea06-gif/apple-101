@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11142b">
+<meta name="description" content="Apple 101 – descoperă universul Apple. Ghiduri, lecții și noutăți despre iPhone, iPad, Mac, Apple Watch și servicii.">
+<title>Apple 101 — Descoperă universul Apple</title>
+<style>
+:root{--bg:#090d1d;--panel:#141a32;--panel2:#1b2442;--text:#f7f8ff;--muted:#aab4d1;--blue:#6aa7ff;--pink:#ff70c8;--cyan:#62e8e0;--purple:#a98bff;--line:rgba(255,255,255,.11);--radius:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 8% 0%,rgba(89,112,255,.24),transparent 30rem),radial-gradient(circle at 95% 15%,rgba(255,83,190,.16),transparent 26rem),var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(9,13,29,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:1.18rem;letter-spacing:-.04em}.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,#62e8e0,#6aa7ff 45%,#ff70c8);display:grid;place-items:center;color:#11142b;font-size:22px;box-shadow:0 6px 25px #6aa7ff44}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{color:var(--muted);text-decoration:none;font-size:.92rem}.navlinks a:hover{color:white}.menu{display:none;background:var(--panel);color:white;border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.hero{padding:82px 0 58px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;border:1px solid #6aa7ff55;background:#6aa7ff15;border-radius:999px;color:#b9d5ff;font-size:.82rem;font-weight:700}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}h1{font-size:clamp(2.7rem,6vw,5.25rem);line-height:.99;letter-spacing:-.065em;margin:22px 0}.gradient{background:linear-gradient(100deg,#62e8e0,#78aaff 45%,#ff80d1);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);font-size:1.12rem;max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:0;border-radius:14px;padding:13px 19px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{color:#10152b;background:linear-gradient(100deg,var(--cyan),#83aaff 55%,#d89cff);box-shadow:0 12px 30px #6aa7ff33}.secondary{color:white;background:#ffffff0c;border:1px solid var(--line)}
+.hero-art{min-height:350px;position:relative;display:grid;place-items:center}.orb{position:absolute;width:270px;height:270px;border-radius:50%;background:conic-gradient(from 20deg,#62e8e0,#6aa7ff,#a98bff,#ff70c8,#62e8e0);filter:blur(1px);opacity:.85;box-shadow:0 0 90px #6a8fff55;animation:float 7s ease-in-out infinite}.orb:after{content:"";position:absolute;inset:12px;border-radius:50%;background:linear-gradient(145deg,#141b38,#090d1d)}.device{z-index:1;width:185px;height:270px;border:5px solid #aeb9df;border-radius:35px;background:linear-gradient(145deg,#26365f,#12172f 70%);box-shadow:0 30px 65px #0009;transform:rotate(-9deg);display:grid;place-items:center;position:relative}.device:before{content:"";position:absolute;top:9px;width:62px;height:15px;background:#090d1d;border-radius:20px}.device span{font-size:5.5rem;background:linear-gradient(140deg,#62e8e0,#8aa8ff,#ff70c8);-webkit-background-clip:text;color:transparent}.float-card{position:absolute;z-index:2;padding:12px 15px;border:1px solid var(--line);background:#151c35dd;backdrop-filter:blur(12px);border-radius:16px;box-shadow:0 15px 40px #0005;font-weight:750}.fc1{top:42px;left:0}.fc2{bottom:45px;right:0}.section{padding:55px 0}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:24px}.kicker{color:var(--cyan);font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;font-weight:850}.section h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.05em;margin:8px 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:22px;border-radius:var(--radius);background:linear-gradient(145deg,#1a2341,#11172c);border:1px solid var(--line);transition:.25s;min-height:190px}.card:hover{transform:translateY(-5px);border-color:#82aaff77;box-shadow:0 18px 35px #0004}.card-icon{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;font-size:25px;margin-bottom:17px;background:linear-gradient(135deg,#62e8e033,#6aa7ff33)}.card h3{margin:0 0 7px;font-size:1.17rem}.card p{margin:0;color:var(--muted);font-size:.94rem}.tag{display:inline-block;margin-top:15px;color:#bcd8ff;font-size:.78rem;font-weight:800}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:20px}.feature-box{padding:28px;border-radius:28px;border:1px solid var(--line);background:linear-gradient(135deg,#29386a,#171b3a 65%,#281b43);min-height:240px;position:relative;overflow:hidden}.feature-box.alt{background:linear-gradient(135deg,#174b56,#172543 65%,#34204d)}.feature-box h3{font-size:1.5rem;margin:10px 0}.feature-box p{color:#d0d9ef;max-width:430px}.feature-emoji{font-size:2rem}.searchbar{width:min(100%,390px);display:flex;gap:8px;background:#ffffff0c;border:1px solid var(--line);padding:8px;border-radius:15px}.searchbar input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:white;padding:6px}.searchbar input::placeholder{color:#8995b5}.searchbar button{background:#ffffff14;border:0;border-radius:10px;color:white;padding:8px 11px}
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.news{padding:20px;border:1px solid var(--line);border-radius:20px;background:#ffffff08}.news small{color:var(--cyan);font-weight:800}.news h3{margin:8px 0}.news p{margin:0;color:var(--muted)}
+footer{margin-top:50px;border-top:1px solid var(--line);padding:28px 0 45px;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.modal{position:fixed;inset:0;background:#030611c9;z-index:40;display:none;place-items:center;padding:20px}.modal.show{display:grid}.modal-inner{width:min(520px,100%);background:#171f3b;border:1px solid var(--line);border-radius:24px;padding:26px;position:relative}.close{position:absolute;right:15px;top:13px;background:#ffffff14;border:0;color:white;border-radius:10px;padding:7px 11px}.modal-inner h2{margin:0 35px 10px 0}.modal-inner p{color:var(--muted)}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(100px);background:#e8f4ff;color:#10152b;padding:12px 18px;border-radius:14px;font-weight:800;z-index:60;transition:.3s;box-shadow:0 12px 30px #0005}.toast.show{transform:translateX(-50%) translateY(0)}
+@keyframes float{50%{transform:translateY(-13px) rotate(8deg)}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px}.hero-art{min-height:300px}.grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;padding:18px;background:#10162c;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.feature{grid-template-columns:1fr}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}.grid{grid-template-columns:1fr}.news-list{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.hero{padding-top:43px}.hero-art{min-height:270px}.orb{width:220px;height:220px}.device{width:150px;height:225px}.fc1{left:0}.fc2{right:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#acasa" aria-label="Apple 101 Acasă"><span class="logo">🍎</span><span>Apple <span class="gradient">101</span></span></a>
+  <nav class="navlinks" id="navlinks"><a href="#exploreaza">Explorează</a><a href="#invata">Învață</a><a href="#noutati">Noutăți</a><a href="#despre">Despre</a></nav>
+  <button class="menu" id="menuBtn" aria-label="Deschide meniul">☰</button>
+</div></header>
+<main>
+<section class="wrap hero" id="acasa">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> UNIVERSUL APPLE, EXPLICAT SIMPLU</div>
+    <h1>Descoperă.<br><span class="gradient">Învață.</span><br>Explorează.</h1>
+    <p class="lead">Ghidul tău pentru lumea Apple. Descoperă dispozitive, învață cum funcționează tehnologia și explorează idei noi.</p>
+    <div class="actions"><a class="btn primary" href="#exploreaza">Explorează acum <span>→</span></a><a class="btn secondary" href="#invata">Începe să înveți</a></div>
+  </div>
+  <div class="hero-art" aria-label="Ilustrație abstractă de tehnologie">
+    <div class="orb"></div><div class="device"><span>⌘</span></div>
+    <div class="float-card fc1">✨ Descoperă tehnologia</div><div class="float-card fc2">📱 Apple, pe înțelesul tău</div>
+  </div>
+</section>
+<section class="section wrap" id="exploreaza">
+  <div class="section-head"><div><div class="kicker">Explorează</div><h2>Universul Apple</h2><p class="muted">Alege o categorie și descoperă mai multe.</p></div>
+  <div class="searchbar"><input id="searchInput" type="search" placeholder="Caută o categorie..."><button id="clearSearch">Șterge</button></div></div>
+  <div class="grid" id="categoryGrid">
+    <article class="card" data-search="iphone telefon ios"><div class="card-icon">📱</div><h3>iPhone</h3><p>Descoperă telefoanele Apple, funcțiile iOS și trucuri utile.</p><span class="tag">TELEFOANE →</span></article>
+    <article class="card" data-search="ipad tableta pencil"><div class="card-icon">▣</div><h3>iPad</h3><p>Tablete pentru creativitate, învățare și productivitate.</p><span class="tag">TABLETE →</span></article>
+    <article class="card" data-search="mac macbook imac macos"><div class="card-icon">💻</div><h3>Mac</h3><p>Explorează MacBook, iMac și sistemul macOS.</p><span class="tag">COMPUTERE →</span></article>
+    <article class="card" data-search="apple watch ceas watchos"><div class="card-icon">⌚</div><h3>Apple Watch</h3><p>Învață despre ceasurile inteligente și watchOS.</p><span class="tag">CEASURI →</span></article>
+    <article class="card" data-search="airpods casti audio"><div class="card-icon">🎧</div><h3>AirPods</h3><p>Sunet wireless, funcții audio și compatibilitate.</p><span class="tag">AUDIO →</span></article>
+    <article class="card" data-search="icloud apple music tv plus servicii"><div class="card-icon">☁️</div><h3>Servicii Apple</h3><p>iCloud, Apple Music, Apple TV și alte servicii.</p><span class="tag">SERVICII →</span></article>
+  </div><p id="noResults" class="muted" hidden>Nu am găsit nicio categorie. Încearcă alt termen.</p>
+</section>
+<section class="section wrap" id="invata">
+  <div class="section-head"><div><div class="kicker">Învață</div><h2>Tehnologia, pas cu pas</h2><p class="muted">Explicații simple pentru începători și pasionați.</p></div></div>
+  <div class="feature">
+    <div class="feature-box"><div class="feature-emoji">🧠</div><h3>Ce este iOS?</h3><p>iOS este sistemul de operare creat de Apple pentru iPhone. El gestionează aplicațiile, setările și funcțiile telefonului.</p><button class="btn secondary learnBtn" data-title="Ce este iOS?" data-text="iOS este sistemul de operare al iPhone-ului. El coordonează aplicațiile, interfața, securitatea și funcțiile dispozitivului. Actualizările iOS pot aduce funcții noi și îmbunătățiri.">Citește lecția →</button></div>
+    <div class="feature-box alt"><div class="feature-emoji">🍏</div><h3>Istoria Apple</h3><p>De la primele computere până la ecosistemul de produse și servicii folosit astăzi în întreaga lume.</p><button class="btn secondary learnBtn" data-title="Istoria Apple" data-text="Apple a fost fondată în 1976. Compania a devenit cunoscută pentru computerele Mac, iar mai târziu a lansat produse importante precum iPod, iPhone, iPad și Apple Watch.">Descoperă istoria →</button></div>
+  </div>
+</section>
+<section class="section wrap" id="noutati">
+  <div class="section-head"><div><div class="kicker">Noutăți</div><h2>Din lumea Apple</h2><p class="muted">O zonă pregătită pentru articole și actualizări.</p></div></div>
+  <div class="news-list">
+    <article class="news"><small>GHIDURI</small><h3>Cum alegi un iPhone?</h3><p>În curând: ghiduri care te ajută să înțelegi diferențele dintre modele.</p></article>
+    <article class="news"><small>ÎNVĂȚARE</small><h3>Descoperă ecosistemul Apple</h3><p>În curând: cum lucrează împreună iPhone, iPad, Mac și Apple Watch.</p></article>
+  </div>
+</section>
+<section class="section wrap" id="despre">
+  <div class="feature-box"><div class="kicker">Despre proiect</div><h3>Apple 101 — tehnologia explicată simplu.</h3><p>Un proiect educativ independent, creat pentru a explora produsele, software-ul și istoria Apple într-un singur loc.</p><p style="font-size:.85rem">Apple 101 nu este afiliat, sponsorizat sau aprobat de Apple Inc. Apple și mărcile sale sunt proprietatea deținătorilor respectivi.</p></div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Apple 101 · Proiect independent</span><span>Creat cu pasiune pentru tehnologie 🍎</span></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-inner"><button class="close" id="closeModal" aria-label="Închide">✕</button><h2 id="modalTitle"></h2><p id="modalText"></p><button class="btn primary" id="okModal">Am înțeles</button></div></div>
+<div class="toast" id="toast" role="status">Gata!</div>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const search=document.getElementById('searchInput'),cards=[...document.querySelectorAll('#categoryGrid .card')],empty=document.getElementById('noResults');
+function filterCards(){let q=search.value.toLocaleLowerCase('ro').trim(),shown=0;cards.forEach(c=>{let ok=(c.dataset.search+' '+c.innerText).toLocaleLowerCase('ro').includes(q);c.hidden=!ok;if(ok)shown++});empty.hidden=shown!==0}
+search.addEventListener('input',filterCards);document.getElementById('clearSearch').addEventListener('click',()=>{search.value='';filterCards();search.focus()});
+const modal=document.getElementById('modal');function openModal(title,text){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=text;modal.classList.add('show')}
+document.querySelectorAll('.learnBtn').forEach(b=>b.addEventListener('click',()=>openModal(b.dataset.title,b.dataset.text)));
+function closeModal(){modal.classList.remove('show')}document.getElementById('closeModal').addEventListener('click',closeModal);document.getElementById('okModal').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script>
+</body></html>
